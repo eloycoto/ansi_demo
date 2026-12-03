@@ -1,0 +1,9 @@
+---
+argument_specs:
+  main:
+    short_description: Run the eloy.rhel.run role
+    options:
+      run_x:
+        description: Integer value printed by the role
+        type: int
+        default: 42

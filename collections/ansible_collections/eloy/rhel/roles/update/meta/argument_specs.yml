@@ -1,0 +1,9 @@
+---
+argument_specs:
+  main:
+    short_description: Print an update version and upgrade installed RHEL packages
+    options:
+      version:
+        description: Version label to print before updating packages
+        type: str
+        required: true

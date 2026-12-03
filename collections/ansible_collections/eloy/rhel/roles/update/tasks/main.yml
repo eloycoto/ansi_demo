@@ -1,0 +1,10 @@
+---
+- name: Print requested update version
+  ansible.builtin.debug:
+    msg: "Update version: {{ version }}"
+
+- name: Upgrade all installed packages with DNF
+  ansible.builtin.dnf:
+    name: "*"
+    state: latest
+    update_only: true
