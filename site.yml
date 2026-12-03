@@ -1,5 +1,6 @@
 ---
 - name: Example playbook
   hosts: localhost
+  become: true
   roles:
-    - role: eloy.rhel.run
+    - role: eloy.rhel.upadte
